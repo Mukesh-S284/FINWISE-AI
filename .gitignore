@@ -2,7 +2,12 @@
 finwise_ai/.env
 **/.env
 .venv/
+**/__pycache__/
 __pycache__/
 *.pyc
 *.json
+*.bak
+.adk/
+**/.adk/
 .streamlit/secrets.toml
+dashboard/app_backup.py
