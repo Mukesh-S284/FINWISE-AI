@@ -1,0 +1,8 @@
+.env
+finwise_ai/.env
+**/.env
+.venv/
+__pycache__/
+*.pyc
+*.json
+.streamlit/secrets.toml
