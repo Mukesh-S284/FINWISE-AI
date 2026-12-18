@@ -12,6 +12,20 @@
 
 ---
 
+## 📸 Live Demo & Sample Output
+
+![FinWise AI Live Multi-Agent Demo](assets/finwise-demo.jpg)
+
+**Sample Multi-Agent Prompt:**
+> *"I have ₹1,00,000. Analyze the best investment options in India, compare their risks and expected returns, create a simple budget, calculate 5-year growth, and give me a professional financial recommendation."*
+
+**What FinWise AI Produces:**
+- **5-Year Growth Comparison Table** using $A = P(1 + r)^t$ across Fixed Deposit (~7% p.a.), Balanced Hybrid Fund (~9% p.a. hypothetical), and Equity Index Fund (~12% p.a. hypothetical) with clear risk levels and volatility disclaimers.
+- **Budgeting Guidance** (50/30/20 baseline rule) tailored to monthly income and expenses.
+- **Practical Next Steps** (3–6 month emergency fund priority and horizon-based asset alignment).
+
+---
+
 ## ✨ Key Features
 
 - **9-Agent Orchestrated Architecture:** `FinWise_AI` (`root_agent`) delegates specialized queries to dedicated domain agents for research, math, investments, budgeting, fraud detection, comparisons, education, reporting, and market intelligence.
